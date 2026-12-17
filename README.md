@@ -2,6 +2,8 @@
 
 Find instructions for checking suspicious clicks, connecting an account and reading reports. This index covers the public stopfakeclicks site in ten languages. Pick your language to browse the guides and check the sources on each page.
 
+**Research data** · [Why 22.6% and 13.6% describe different things in the same 16,054 visits](studies/2026-12-11-google-ads/README.md) · [Published table and methodology](https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data)
+
 **Start here** · [Audit a campaign](https://stopfakeclicks.com/tools/google-ads-audit) · [Connect Google Ads](https://stopfakeclicks.com/setup/connect-google-ads) · [Verify the mobile apps](https://stopfakeclicks.com/mobile-app)
 
 **Read reports with AI** · [Claude directory](https://claude.ai/directory/stopfakeclicks) · [MCP permissions](https://stopfakeclicks.com/help/mcp) · [Example calls on GitHub](https://github.com/StopFakeClicks/mcp-reports)

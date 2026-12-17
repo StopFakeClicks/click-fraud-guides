@@ -1,0 +1,13 @@
+period_start,period_end,sites,total_clicks,measure,clicks,share_percent,source
+2026-10-11,2026-12-11,11,16054,same_site_ip_2plus,3631,22.617,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,same_site_ip_other_click_under_24h,3166,19.721,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,same_site_ip_5plus,502,3.127,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,vpn_or_proxy,332,2.068,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,data_centre,73,0.455,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,browser_automation_signal,4,0.025,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,no_recorded_time,1801,11.218,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,scrolled,3701,23.053,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,phone,13665,85.119,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,mobile_network,9047,56.354,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,first_visit_in_recurrent_site_ip_pairs,1450,9.032,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
+2026-10-11,2026-12-11,11,16054,subsequent_visits_same_site_ip,2181,13.585,https://stopfakeclicks.com/guides/click-fraud-statistics-google-ads#data
