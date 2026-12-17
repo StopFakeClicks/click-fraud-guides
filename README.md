@@ -34,6 +34,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify Setup | stopfakeclicks Google Ads Bot Blocker](https://stopfakeclicks.com/setup/shopify)
 - [WooCommerce Setup | stopfakeclicks Google Ads Bot Blocker](https://stopfakeclicks.com/setup/woocommerce)
 
+- [Google Ads budget change simulator | Account GUARD](https://stopfakeclicks.com/help/account-guard)
 - [Google Ads reports in ChatGPT | stopfakeclicks](https://stopfakeclicks.com/help/chatgpt)
 - [Google Ads monitoring in Claude | stopfakeclicks](https://stopfakeclicks.com/help/claude)
 - [stopfakeclicks MCP examples on GitHub](https://stopfakeclicks.com/help/github)
@@ -89,6 +90,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Konfiguracja Shopify | stopfakeclicks blokada botów](https://stopfakeclicks.com/pl/setup/shopify)
 - [Konfiguracja WooCommerce | stopfakeclicks blokada botów](https://stopfakeclicks.com/pl/setup/woocommerce)
 
+- [Symulator zmiany budżetu Google Ads | Account GUARD](https://stopfakeclicks.com/pl/help/account-guard)
 - [Raporty Google Ads w ChatGPT | stopfakeclicks](https://stopfakeclicks.com/pl/help/chatgpt)
 - [Monitorowanie Google Ads w Claude | stopfakeclicks](https://stopfakeclicks.com/pl/help/claude)
 - [Przykłady raportów MCP stopfakeclicks na GitHubie](https://stopfakeclicks.com/pl/help/github)
@@ -142,6 +144,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify-Einrichtung | stopfakeclicks Bot-Blocker](https://stopfakeclicks.com/de/setup/shopify)
 - [WooCommerce-Einrichtung | stopfakeclicks Bot-Blocker](https://stopfakeclicks.com/de/setup/woocommerce)
 
+- [Budgetänderungen in Google Ads simulieren | Account GUARD](https://stopfakeclicks.com/de/help/account-guard)
 - [Google Ads-Berichte in ChatGPT | stopfakeclicks](https://stopfakeclicks.com/de/help/chatgpt)
 - [Google Ads mit Claude überwachen | stopfakeclicks](https://stopfakeclicks.com/de/help/claude)
 - [MCP-Beispiele für stopfakeclicks auf GitHub](https://stopfakeclicks.com/de/help/github)
@@ -194,6 +197,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Configuration Shopify | stopfakeclicks anti-bots](https://stopfakeclicks.com/fr/setup/shopify)
 - [Configuration WooCommerce | stopfakeclicks anti-bots](https://stopfakeclicks.com/fr/setup/woocommerce)
 
+- [Simuler un changement de budget Google Ads | Account GUARD](https://stopfakeclicks.com/fr/help/account-guard)
 - [Rapports Google Ads dans ChatGPT | stopfakeclicks](https://stopfakeclicks.com/fr/help/chatgpt)
 - [Suivi de Google Ads dans Claude | stopfakeclicks](https://stopfakeclicks.com/fr/help/claude)
 - [Exemples MCP de stopfakeclicks sur GitHub](https://stopfakeclicks.com/fr/help/github)
@@ -247,6 +251,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Configuración en Shopify | stopfakeclicks antibots](https://stopfakeclicks.com/es/setup/shopify)
 - [Configuración en WooCommerce | stopfakeclicks antibots](https://stopfakeclicks.com/es/setup/woocommerce)
 
+- [Simular un cambio de presupuesto en Google Ads | Account GUARD](https://stopfakeclicks.com/es/help/account-guard)
 - [Informes de Google Ads en ChatGPT | stopfakeclicks](https://stopfakeclicks.com/es/help/chatgpt)
 - [Supervisión de Google Ads en Claude | stopfakeclicks](https://stopfakeclicks.com/es/help/claude)
 - [Ejemplos de MCP de stopfakeclicks en GitHub](https://stopfakeclicks.com/es/help/github)
@@ -300,6 +305,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify: configurazione | stopfakeclicks per Google Ads](https://stopfakeclicks.com/it/setup/shopify)
 - [WooCommerce: configurazione | stopfakeclicks per Google Ads](https://stopfakeclicks.com/it/setup/woocommerce)
 
+- [Simulare una modifica del budget Google Ads | Account GUARD](https://stopfakeclicks.com/it/help/account-guard)
 - [Report di Google Ads in ChatGPT | stopfakeclicks](https://stopfakeclicks.com/it/help/chatgpt)
 - [Monitoraggio di Google Ads in Claude | stopfakeclicks](https://stopfakeclicks.com/it/help/claude)
 - [Esempi MCP di stopfakeclicks su GitHub](https://stopfakeclicks.com/it/help/github)
@@ -352,6 +358,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Instellen voor Shopify | stopfakeclicks botblokker](https://stopfakeclicks.com/nl/setup/shopify)
 - [Instellen voor WooCommerce | stopfakeclicks botblokker](https://stopfakeclicks.com/nl/setup/woocommerce)
 
+- [Een budgetwijziging in Google Ads simuleren | Account GUARD](https://stopfakeclicks.com/nl/help/account-guard)
 - [Google Ads-rapporten in ChatGPT | stopfakeclicks](https://stopfakeclicks.com/nl/help/chatgpt)
 - [Google Ads bewaken met Claude | stopfakeclicks](https://stopfakeclicks.com/nl/help/claude)
 - [MCP-voorbeelden van stopfakeclicks op GitHub](https://stopfakeclicks.com/nl/help/github)
@@ -405,6 +412,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Configuração na Shopify | stopfakeclicks antibots](https://stopfakeclicks.com/pt-br/setup/shopify)
 - [Configuração no WooCommerce | stopfakeclicks antibots](https://stopfakeclicks.com/pt-br/setup/woocommerce)
 
+- [Simular uma mudança de orçamento no Google Ads | Account GUARD](https://stopfakeclicks.com/pt-br/help/account-guard)
 - [Relatórios do Google Ads no ChatGPT | stopfakeclicks](https://stopfakeclicks.com/pt-br/help/chatgpt)
 - [Monitoramento do Google Ads no Claude | stopfakeclicks](https://stopfakeclicks.com/pt-br/help/claude)
 - [Exemplos de MCP do stopfakeclicks no GitHub](https://stopfakeclicks.com/pt-br/help/github)
@@ -457,6 +465,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify وإعلانات Google: إعداد مانع البوتات stopfakeclicks](https://stopfakeclicks.com/ar/setup/shopify)
 - [WooCommerce وإعلانات Google: ضبط مانع البوتات stopfakeclicks](https://stopfakeclicks.com/ar/setup/woocommerce)
 
+- [محاكاة تغيير الميزانية في إعلانات Google | Account GUARD](https://stopfakeclicks.com/ar/help/account-guard)
 - [تقارير Google Ads في ChatGPT | stopfakeclicks](https://stopfakeclicks.com/ar/help/chatgpt)
 - [مراقبة Google Ads عبر Claude | stopfakeclicks](https://stopfakeclicks.com/ar/help/claude)
 - [أمثلة MCP من stopfakeclicks على GitHub](https://stopfakeclicks.com/ar/help/github)
@@ -509,6 +518,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify 设置 | stopfakeclicks 机器人拦截](https://stopfakeclicks.com/zh/setup/shopify)
 - [WooCommerce 设置 | stopfakeclicks](https://stopfakeclicks.com/zh/setup/woocommerce)
 
+- [模拟 Google Ads 预算变更 | Account GUARD](https://stopfakeclicks.com/zh/help/account-guard)
 - [在 ChatGPT 中查看 Google Ads 报告 | stopfakeclicks](https://stopfakeclicks.com/zh/help/chatgpt)
 - [使用 Claude 查看 Google Ads 监控状态 | stopfakeclicks](https://stopfakeclicks.com/zh/help/claude)
 - [GitHub 上的 stopfakeclicks MCP 示例](https://stopfakeclicks.com/zh/help/github)
