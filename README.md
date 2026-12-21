@@ -34,7 +34,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify Setup | stopfakeclicks Google Ads Bot Blocker](https://stopfakeclicks.com/setup/shopify)
 - [WooCommerce Setup | stopfakeclicks Google Ads Bot Blocker](https://stopfakeclicks.com/setup/woocommerce)
 
-- [Google Ads budget change simulator | Account GUARD](https://stopfakeclicks.com/help/account-guard)
+- [Who raised the daily budget from $100 to $500?](https://stopfakeclicks.com/help/account-guard)
 - [Google Ads permissions and how to revoke access](https://stopfakeclicks.com/trust)
 - [Google Ads reports in ChatGPT | stopfakeclicks](https://stopfakeclicks.com/help/chatgpt)
 - [Google Ads monitoring in Claude | stopfakeclicks](https://stopfakeclicks.com/help/claude)
@@ -42,7 +42,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [stopfakeclicks MCP examples on GitHub](https://stopfakeclicks.com/help/github)
 - [Your Google Ads script — Google Ads Click Fraud Protection | stopfakeclicks](https://stopfakeclicks.com/help/google-ads-script)
 - [Google Ads reports in ChatGPT and Claude via MCP | stopfakeclicks](https://stopfakeclicks.com/help/mcp)
-- [New signals: the evidence behind a block — Google Ads Click Fraud Protection | stopfakeclicks](https://stopfakeclicks.com/help/new-signals)
+- [How much does Google Ads protection cost?](https://stopfakeclicks.com/pricing)
+- [How does stopfakeclicks detect invalid Google Ads clicks?](https://stopfakeclicks.com/detection-engine)
+- [New signals for Google Ads clicks](https://stopfakeclicks.com/help/new-signals)
 - [Troubleshooting — Google Ads Click Fraud Protection | stopfakeclicks](https://stopfakeclicks.com/help/troubleshooting)
 - [How to unblock a source — Google Ads Click Fraud Protection | stopfakeclicks](https://stopfakeclicks.com/help/unblock)
 
@@ -92,7 +94,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Konfiguracja Shopify | stopfakeclicks blokada botów](https://stopfakeclicks.com/pl/setup/shopify)
 - [Konfiguracja WooCommerce | stopfakeclicks blokada botów](https://stopfakeclicks.com/pl/setup/woocommerce)
 
-- [Symulator zmiany budżetu Google Ads | Account GUARD](https://stopfakeclicks.com/pl/help/account-guard)
+- [Kto zmienił budżet ze 100 na 500 zł?](https://stopfakeclicks.com/pl/help/account-guard)
 - [Uprawnienia Google Ads i cofanie dostępu](https://stopfakeclicks.com/pl/trust)
 - [Raporty Google Ads w ChatGPT | stopfakeclicks](https://stopfakeclicks.com/pl/help/chatgpt)
 - [Monitorowanie Google Ads w Claude | stopfakeclicks](https://stopfakeclicks.com/pl/help/claude)
@@ -100,7 +102,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Przykłady raportów MCP stopfakeclicks na GitHubie](https://stopfakeclicks.com/pl/help/github)
 - [Twój skrypt Google Ads — Ochrona przed wyklikiwaniem reklam Google Ads | stopfakeclicks](https://stopfakeclicks.com/pl/help/google-ads-script)
 - [Raporty Google Ads w ChatGPT i Claude przez MCP | stopfakeclicks](https://stopfakeclicks.com/pl/help/mcp)
-- [Nowe sygnały: dowody, które stoją za blokadą — Ochrona przed wyklikiwaniem reklam Google Ads | stopfakeclicks](https://stopfakeclicks.com/pl/help/new-signals)
+- [Ile kosztuje ochrona Google Ads?](https://stopfakeclicks.com/pl/pricing)
+- [Jak stopfakeclicks wykrywa nieprawidłowe kliknięcia w Google Ads?](https://stopfakeclicks.com/pl/detection-engine)
+- [Nowe sygnały dla kliknięć w Google Ads](https://stopfakeclicks.com/pl/help/new-signals)
 - [Rozwiązywanie problemów — Ochrona przed wyklikiwaniem reklam Google Ads | stopfakeclicks](https://stopfakeclicks.com/pl/help/troubleshooting)
 - [Jak odblokować źródło — Ochrona przed wyklikiwaniem reklam Google Ads | stopfakeclicks](https://stopfakeclicks.com/pl/help/unblock)
 
@@ -148,7 +152,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify-Einrichtung | stopfakeclicks Bot-Blocker](https://stopfakeclicks.com/de/setup/shopify)
 - [WooCommerce-Einrichtung | stopfakeclicks Bot-Blocker](https://stopfakeclicks.com/de/setup/woocommerce)
 
-- [Budgetänderungen in Google Ads simulieren | Account GUARD](https://stopfakeclicks.com/de/help/account-guard)
+- [Wer hat das Tagesbudget von 100 € auf 500 € erhöht?](https://stopfakeclicks.com/de/help/account-guard)
 - [Google Ads-Berechtigungen und Zugriff entziehen](https://stopfakeclicks.com/de/trust)
 - [Google Ads-Berichte in ChatGPT | stopfakeclicks](https://stopfakeclicks.com/de/help/chatgpt)
 - [Google Ads mit Claude überwachen | stopfakeclicks](https://stopfakeclicks.com/de/help/claude)
@@ -156,7 +160,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [MCP-Beispiele für stopfakeclicks auf GitHub](https://stopfakeclicks.com/de/help/github)
 - [Ihr Google Ads-Skript — Schutz vor Klickbetrug bei Google Ads | stopfakeclicks](https://stopfakeclicks.com/de/help/google-ads-script)
 - [Google Ads-Berichte in ChatGPT und Claude per MCP | stopfakeclicks](https://stopfakeclicks.com/de/help/mcp)
-- [Neue Signale: die Belege hinter einer Sperre — Schutz vor Klickbetrug bei Google Ads | stopfakeclicks](https://stopfakeclicks.com/de/help/new-signals)
+- [Was kostet der Schutz für Google Ads?](https://stopfakeclicks.com/de/pricing)
+- [Wie erkennt stopfakeclicks ungültige Klicks bei Google Ads?](https://stopfakeclicks.com/de/detection-engine)
+- [Neue Signale für Google Ads-Klicks](https://stopfakeclicks.com/de/help/new-signals)
 - [Fehlerbehebung — Schutz vor Klickbetrug bei Google Ads | stopfakeclicks](https://stopfakeclicks.com/de/help/troubleshooting)
 - [So entsperren Sie eine Quelle — Schutz vor Klickbetrug bei Google Ads | stopfakeclicks](https://stopfakeclicks.com/de/help/unblock)
 
@@ -203,7 +209,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Configuration Shopify | stopfakeclicks anti-bots](https://stopfakeclicks.com/fr/setup/shopify)
 - [Configuration WooCommerce | stopfakeclicks anti-bots](https://stopfakeclicks.com/fr/setup/woocommerce)
 
-- [Simuler un changement de budget Google Ads | Account GUARD](https://stopfakeclicks.com/fr/help/account-guard)
+- [Qui a fait passer le budget quotidien de 100 € à 500 € ?](https://stopfakeclicks.com/fr/help/account-guard)
 - [Autorisations Google Ads et révocation des accès](https://stopfakeclicks.com/fr/trust)
 - [Rapports Google Ads dans ChatGPT | stopfakeclicks](https://stopfakeclicks.com/fr/help/chatgpt)
 - [Suivi de Google Ads dans Claude | stopfakeclicks](https://stopfakeclicks.com/fr/help/claude)
@@ -211,7 +217,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Exemples MCP de stopfakeclicks sur GitHub](https://stopfakeclicks.com/fr/help/github)
 - [Votre script Google Ads — Protection contre la fraude au clic sur Google Ads | stopfakeclicks](https://stopfakeclicks.com/fr/help/google-ads-script)
 - [Rapports Google Ads dans ChatGPT et Claude via MCP | stopfakeclicks](https://stopfakeclicks.com/fr/help/mcp)
-- [Nouveaux signaux : les preuves derrière un blocage — Protection contre la fraude au clic sur Google Ads | stopfakeclicks](https://stopfakeclicks.com/fr/help/new-signals)
+- [Combien coûte la protection Google Ads ?](https://stopfakeclicks.com/fr/pricing)
+- [Comment stopfakeclicks détecte-t-il les clics incorrects sur Google Ads ?](https://stopfakeclicks.com/fr/detection-engine)
+- [Nouveaux signaux des clics Google Ads](https://stopfakeclicks.com/fr/help/new-signals)
 - [Dépannage — Protection contre la fraude au clic sur Google Ads | stopfakeclicks](https://stopfakeclicks.com/fr/help/troubleshooting)
 - [Comment débloquer une source — Protection contre la fraude au clic sur Google Ads | stopfakeclicks](https://stopfakeclicks.com/fr/help/unblock)
 
@@ -259,7 +267,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Configuración en Shopify | stopfakeclicks antibots](https://stopfakeclicks.com/es/setup/shopify)
 - [Configuración en WooCommerce | stopfakeclicks antibots](https://stopfakeclicks.com/es/setup/woocommerce)
 
-- [Simular un cambio de presupuesto en Google Ads | Account GUARD](https://stopfakeclicks.com/es/help/account-guard)
+- [¿Quién subió el presupuesto diario de 100 € a 500 €?](https://stopfakeclicks.com/es/help/account-guard)
 - [Permisos de Google Ads y cómo revocar el acceso](https://stopfakeclicks.com/es/trust)
 - [Informes de Google Ads en ChatGPT | stopfakeclicks](https://stopfakeclicks.com/es/help/chatgpt)
 - [Supervisión de Google Ads en Claude | stopfakeclicks](https://stopfakeclicks.com/es/help/claude)
@@ -267,7 +275,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Ejemplos de MCP de stopfakeclicks en GitHub](https://stopfakeclicks.com/es/help/github)
 - [Tu script de Google Ads — Protección contra el fraude de clics en Google Ads | stopfakeclicks](https://stopfakeclicks.com/es/help/google-ads-script)
 - [Informes de Google Ads en ChatGPT y Claude con MCP | stopfakeclicks](https://stopfakeclicks.com/es/help/mcp)
-- [Señales nuevas: las pruebas detrás de un bloqueo — Protección contra el fraude de clics en Google Ads | stopfakeclicks](https://stopfakeclicks.com/es/help/new-signals)
+- [¿Cuánto cuesta proteger Google Ads?](https://stopfakeclicks.com/es/pricing)
+- [¿Cómo detecta stopfakeclicks los clics no válidos en Google Ads?](https://stopfakeclicks.com/es/detection-engine)
+- [Nuevas señales para clics de Google Ads](https://stopfakeclicks.com/es/help/new-signals)
 - [Solución de problemas — Protección contra el fraude de clics en Google Ads | stopfakeclicks](https://stopfakeclicks.com/es/help/troubleshooting)
 - [Cómo desbloquear una fuente — Protección contra el fraude de clics en Google Ads | stopfakeclicks](https://stopfakeclicks.com/es/help/unblock)
 
@@ -315,7 +325,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify: configurazione | stopfakeclicks per Google Ads](https://stopfakeclicks.com/it/setup/shopify)
 - [WooCommerce: configurazione | stopfakeclicks per Google Ads](https://stopfakeclicks.com/it/setup/woocommerce)
 
-- [Simulare una modifica del budget Google Ads | Account GUARD](https://stopfakeclicks.com/it/help/account-guard)
+- [Chi ha alzato il budget giornaliero da 100 € a 500 €?](https://stopfakeclicks.com/it/help/account-guard)
 - [Autorizzazioni Google Ads e revoca degli accessi](https://stopfakeclicks.com/it/trust)
 - [Report di Google Ads in ChatGPT | stopfakeclicks](https://stopfakeclicks.com/it/help/chatgpt)
 - [Monitoraggio di Google Ads in Claude | stopfakeclicks](https://stopfakeclicks.com/it/help/claude)
@@ -323,7 +333,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Esempi MCP di stopfakeclicks su GitHub](https://stopfakeclicks.com/it/help/github)
 - [Il tuo script Google Ads — Protezione dal click fraud su Google Ads | stopfakeclicks](https://stopfakeclicks.com/it/help/google-ads-script)
 - [Rapporti Google Ads in ChatGPT e Claude con MCP | stopfakeclicks](https://stopfakeclicks.com/it/help/mcp)
-- [Nuovi segnali: le prove dietro un blocco — Protezione dal click fraud su Google Ads | stopfakeclicks](https://stopfakeclicks.com/it/help/new-signals)
+- [Quanto costa proteggere Google Ads?](https://stopfakeclicks.com/it/pricing)
+- [Come rileva stopfakeclicks i clic non validi su Google Ads?](https://stopfakeclicks.com/it/detection-engine)
+- [Nuovi segnali per i clic Google Ads](https://stopfakeclicks.com/it/help/new-signals)
 - [Risoluzione dei problemi — Protezione dal click fraud su Google Ads | stopfakeclicks](https://stopfakeclicks.com/it/help/troubleshooting)
 - [Come sbloccare una sorgente — Protezione dal click fraud su Google Ads | stopfakeclicks](https://stopfakeclicks.com/it/help/unblock)
 
@@ -370,7 +382,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Instellen voor Shopify | stopfakeclicks botblokker](https://stopfakeclicks.com/nl/setup/shopify)
 - [Instellen voor WooCommerce | stopfakeclicks botblokker](https://stopfakeclicks.com/nl/setup/woocommerce)
 
-- [Een budgetwijziging in Google Ads simuleren | Account GUARD](https://stopfakeclicks.com/nl/help/account-guard)
+- [Wie verhoogde het dagbudget van € 100 naar € 500?](https://stopfakeclicks.com/nl/help/account-guard)
 - [Google Ads-rechten en toegang intrekken](https://stopfakeclicks.com/nl/trust)
 - [Google Ads-rapporten in ChatGPT | stopfakeclicks](https://stopfakeclicks.com/nl/help/chatgpt)
 - [Google Ads bewaken met Claude | stopfakeclicks](https://stopfakeclicks.com/nl/help/claude)
@@ -378,7 +390,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [MCP-voorbeelden van stopfakeclicks op GitHub](https://stopfakeclicks.com/nl/help/github)
 - [Jouw Google Ads-script — Bescherming tegen klikfraude in Google Ads | stopfakeclicks](https://stopfakeclicks.com/nl/help/google-ads-script)
 - [Google Ads-rapporten in ChatGPT en Claude via MCP | stopfakeclicks](https://stopfakeclicks.com/nl/help/mcp)
-- [Nieuwe signalen: het bewijs achter een blokkade — Bescherming tegen klikfraude in Google Ads | stopfakeclicks](https://stopfakeclicks.com/nl/help/new-signals)
+- [Wat kost bescherming voor Google Ads?](https://stopfakeclicks.com/nl/pricing)
+- [Hoe herkent stopfakeclicks ongeldige klikken in Google Ads?](https://stopfakeclicks.com/nl/detection-engine)
+- [Nieuwe signalen voor Google Ads-klikken](https://stopfakeclicks.com/nl/help/new-signals)
 - [Problemen oplossen — Bescherming tegen klikfraude in Google Ads | stopfakeclicks](https://stopfakeclicks.com/nl/help/troubleshooting)
 - [Een bron deblokkeren — Bescherming tegen klikfraude in Google Ads | stopfakeclicks](https://stopfakeclicks.com/nl/help/unblock)
 
@@ -426,7 +440,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Configuração na Shopify | stopfakeclicks antibots](https://stopfakeclicks.com/pt-br/setup/shopify)
 - [Configuração no WooCommerce | stopfakeclicks antibots](https://stopfakeclicks.com/pt-br/setup/woocommerce)
 
-- [Simular uma mudança de orçamento no Google Ads | Account GUARD](https://stopfakeclicks.com/pt-br/help/account-guard)
+- [Quem aumentou o orçamento diário de R$ 100 para R$ 500?](https://stopfakeclicks.com/pt-br/help/account-guard)
 - [Permissões do Google Ads e como revogar o acesso](https://stopfakeclicks.com/pt-br/trust)
 - [Relatórios do Google Ads no ChatGPT | stopfakeclicks](https://stopfakeclicks.com/pt-br/help/chatgpt)
 - [Monitoramento do Google Ads no Claude | stopfakeclicks](https://stopfakeclicks.com/pt-br/help/claude)
@@ -434,7 +448,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Exemplos de MCP do stopfakeclicks no GitHub](https://stopfakeclicks.com/pt-br/help/github)
 - [Seu script do Google Ads — Proteção contra click fraud no Google Ads | stopfakeclicks](https://stopfakeclicks.com/pt-br/help/google-ads-script)
 - [Relatórios do Google Ads no ChatGPT e Claude via MCP | stopfakeclicks](https://stopfakeclicks.com/pt-br/help/mcp)
-- [Novos sinais: as evidências por trás de um bloqueio — Proteção contra click fraud no Google Ads | stopfakeclicks](https://stopfakeclicks.com/pt-br/help/new-signals)
+- [Quanto custa proteger o Google Ads?](https://stopfakeclicks.com/pt-br/pricing)
+- [Como a stopfakeclicks detecta cliques inválidos no Google Ads?](https://stopfakeclicks.com/pt-br/detection-engine)
+- [Novos sinais para cliques do Google Ads](https://stopfakeclicks.com/pt-br/help/new-signals)
 - [Solução de problemas — Proteção contra click fraud no Google Ads | stopfakeclicks](https://stopfakeclicks.com/pt-br/help/troubleshooting)
 - [Como desbloquear uma fonte — Proteção contra click fraud no Google Ads | stopfakeclicks](https://stopfakeclicks.com/pt-br/help/unblock)
 
@@ -481,7 +497,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify وإعلانات Google: إعداد مانع البوتات stopfakeclicks](https://stopfakeclicks.com/ar/setup/shopify)
 - [WooCommerce وإعلانات Google: ضبط مانع البوتات stopfakeclicks](https://stopfakeclicks.com/ar/setup/woocommerce)
 
-- [محاكاة تغيير الميزانية في إعلانات Google | Account GUARD](https://stopfakeclicks.com/ar/help/account-guard)
+- [من رفع الميزانية اليومية من 100 إلى 500 ريال سعودي؟](https://stopfakeclicks.com/ar/help/account-guard)
 - [أذونات إعلانات Google وكيفية إلغاء الوصول](https://stopfakeclicks.com/ar/trust)
 - [تقارير Google Ads في ChatGPT | stopfakeclicks](https://stopfakeclicks.com/ar/help/chatgpt)
 - [مراقبة Google Ads عبر Claude | stopfakeclicks](https://stopfakeclicks.com/ar/help/claude)
@@ -489,7 +505,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [أمثلة MCP من stopfakeclicks على GitHub](https://stopfakeclicks.com/ar/help/github)
 - [نصك البرمجي في إعلانات Google — حماية إعلانات Google Ads من النقرات الوهمية | stopfakeclicks](https://stopfakeclicks.com/ar/help/google-ads-script)
 - [تقارير Google Ads في ChatGPT وClaude عبر MCP | stopfakeclicks](https://stopfakeclicks.com/ar/help/mcp)
-- [«الإشارات الجديدة»: الأدلة التي يستند إليها الحظر — حماية إعلانات Google Ads من النقرات الوهمية | stopfakeclicks](https://stopfakeclicks.com/ar/help/new-signals)
+- [كم تبلغ تكلفة حماية إعلانات Google؟](https://stopfakeclicks.com/ar/pricing)
+- [كيف يرصد stopfakeclicks النقرات غير الصالحة في إعلانات Google؟](https://stopfakeclicks.com/ar/detection-engine)
+- [الإشارات الجديدة لنقرات إعلانات Google](https://stopfakeclicks.com/ar/help/new-signals)
 - [حلّ المشكلات — حماية إعلانات Google Ads من النقرات الوهمية | stopfakeclicks](https://stopfakeclicks.com/ar/help/troubleshooting)
 - [كيف ترفع الحظر عن مصدر — حماية إعلانات Google Ads من النقرات الوهمية | stopfakeclicks](https://stopfakeclicks.com/ar/help/unblock)
 
@@ -536,7 +554,7 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [Shopify 设置 | stopfakeclicks 机器人拦截](https://stopfakeclicks.com/zh/setup/shopify)
 - [WooCommerce 设置 | stopfakeclicks](https://stopfakeclicks.com/zh/setup/woocommerce)
 
-- [模拟 Google Ads 预算变更 | Account GUARD](https://stopfakeclicks.com/zh/help/account-guard)
+- [谁把每日预算从 100 元提高到了 500 元？](https://stopfakeclicks.com/zh/help/account-guard)
 - [Google Ads 权限及撤销访问的方法](https://stopfakeclicks.com/zh/trust)
 - [在 ChatGPT 中查看 Google Ads 报告 | stopfakeclicks](https://stopfakeclicks.com/zh/help/chatgpt)
 - [使用 Claude 查看 Google Ads 监控状态 | stopfakeclicks](https://stopfakeclicks.com/zh/help/claude)
@@ -544,7 +562,9 @@ Find instructions for checking suspicious clicks, connecting an account and read
 - [GitHub 上的 stopfakeclicks MCP 示例](https://stopfakeclicks.com/zh/help/github)
 - [你的 Google Ads（谷歌广告）脚本 — Google Ads 恶意点击防护 | stopfakeclicks](https://stopfakeclicks.com/zh/help/google-ads-script)
 - [通过 MCP 在 ChatGPT 和 Claude 中查看 Google Ads 报告 | stopfakeclicks](https://stopfakeclicks.com/zh/help/mcp)
-- [“新信号”：屏蔽背后的证据 — Google Ads 恶意点击防护 | stopfakeclicks](https://stopfakeclicks.com/zh/help/new-signals)
+- [Google Ads 防护每月多少钱？](https://stopfakeclicks.com/zh/pricing)
+- [stopfakeclicks 如何识别 Google Ads 无效点击？](https://stopfakeclicks.com/zh/detection-engine)
+- [Google Ads 点击的新信号](https://stopfakeclicks.com/zh/help/new-signals)
 - [问题排查 — Google Ads 恶意点击防护 | stopfakeclicks](https://stopfakeclicks.com/zh/help/troubleshooting)
 - [如何解除对某个来源的屏蔽 — Google Ads 恶意点击防护 | stopfakeclicks](https://stopfakeclicks.com/zh/help/unblock)
 
